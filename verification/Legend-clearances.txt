@@ -1,0 +1,71 @@
+Fulmar v0.1   |   Silkscreen verification
+
+Distances from the outer edge of plotted ink to solder mask openings, then to tented drills.
+Each line lists the pad(s) sharing that opening or the via centre in front-view millimetres.
+Nominal Gerber distances exclude manufacturing variation.
+
+Both copper, mask and paste layers, outline and drills match the previous layout.
+Front mask apertures 32
+J1.1 0.215000 mm
+J1.2 0.249472 mm
+J1.3 0.237788 mm
+J1.4 0.219719 mm
+L1.1 0.277858 mm
+L1.2 1.117295 mm
+U2.3 + JP3.1 0.169285 mm
+C2.1 0.254995 mm
+C1.2 0.350730 mm
+U2.2 + JP3.2 0.355000 mm
+U1.6 1.606976 mm
+U1.7 1.894706 mm
+U1.8 2.249036 mm
+U1.9 2.516153 mm
+U1.10 2.480000 mm
+U2.1 1.264996 mm
+JP3.3 0.155000 mm
+U1.11 1.031118 mm
+C2.2 0.350722 mm
+C1.1 0.288402 mm
+U1.5 1.698163 mm
+U1.4 1.278927 mm
+U1.3 0.846411 mm
+U1.2 0.415108 mm
+U1.1 0.180000 mm
+R2.1 0.169382 mm
+R2.2 0.163618 mm
+R2.1 + R2.2 0.915000 mm
+R1.2 0.169382 mm
+R1.1 0.163618 mm
+R1.2 0.915000 mm
+R1.1 0.915000 mm
+via EN 7.1131 12.69 0.197501 mm
+via EN 12.97 15.33 2.138809 mm
+via GND 9.03 19.82 0.967295 mm
+via GND 2.48 15.88 1.027796 mm
+via SEL 11.50119 12.69 0.197501 mm
+via CFG3 4.33 7.07875 0.423750 mm
+Rear mask apertures 15
+J1.1 3.026950 mm
+J1.2 1.374142 mm
+J1.3 0.246097 mm
+J1.4 0.193658 mm
+JP2.3 0.159997 mm
+JP2.1 + JP2.2 0.159977 mm
+JP3.1 0.169285 mm
+JP3.2 + JP3.3 0.154999 mm
+JP1.1 0.160000 mm
+JP1.2 0.159996 mm
+R2.1 1.023312 mm
+R2.2 0.162050 mm
+R3.1 + R3.2 0.160000 mm
+R1.2 0.911941 mm
+R1.1 0.217133 mm
+via EN 7.1131 12.69 0.634000 mm
+via EN 12.97 15.33 0.719464 mm
+via GND 9.03 19.82 0.161970 mm
+via GND 2.48 15.88 0.152062 mm
+via SEL 11.50119 12.69 0.597624 mm
+via CFG3 4.33 7.07875 0.628928 mm
+R3 lettering to frame (0.16333, [(8.275, 4.52), (8.4383, 4.52)])
+Last row to rule (0.16047, [(5.3226, 11.756), (5.3226, 11.5955)])
+All nominal ink-to-mask and ink-to-tented-drill gaps meet 0.150 mm.

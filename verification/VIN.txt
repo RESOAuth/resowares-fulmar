@@ -1,0 +1,25 @@
+Fulmar v0.1     Matched power traces
+All dimensions in mm. Front view, Y increases towards the header.
+
+Verified front Gerber track widths
+JP3.3 (O) to C1.1                  1.00
+C1.1 to U1.10                      0.75
+C2.1 to U1.6                       0.75
+C2.1 to J1.1                       1.00
+
+Straight VIN section above the optional detector
+                                     Initial       Current
+Trace width                              0.72         1.00
+Centre Y                                14.45        14.31
+Upper edge Y                            14.09        13.81
+Lower edge Y                            14.81        14.81
+Minimum gap to EN via copper             0.22         0.22
+Gap to top of EN pad                     0.56         0.56
+
+The EN via centre is (12.97, 15.33). Its 0.60 diameter copper land starts at Y 15.03. The straight VIN run above it has the closest copper edge. The 45-degree bend clears the EN via land by 0.232 mm. All clearances are nominal, before fabrication tolerances.
+
+The JP3 bridge runs from X 13.875 to 14.625, centred at X 14.25. The Gerber width at the midpoint between O and I is 0.75 mm. The 0.88 mm rear mask opening leaves 0.065 mm on each side of the link. The gap between the two lands is 0.30 mm. The EN route and surrounding ground fill changed. The O-I link is unchanged. The 1.00 mm supply from J1.4 to I and 0.22 mm control feeds are unchanged. The temporary board with the link removed passed the open-link check in JP3-open.rpt.
+
+The 0.75 mm front connections take matching 45° turns into the TPS63900 power pads. The rounded ends overlap the existing 0.25 × 0.60 mm lands. The distance from each power land to its neighbouring switch land is 0.25 mm. The nearest edge of each new trace to that neighbouring land is 0.27 mm. The VIN trace runs straight into C1.1 from the bend at the IC. The diagonal clears C1 ground by about 0.23 mm.
+
+The ground fill was regenerated. Ground via A remains at (9.03, 19.82). The other ground via under C2 remains at (2.48, 15.88). The upper EN via moved under the first 5 of 5.5V. Both mask layers remain unchanged. The legend has been adjusted on both faces. The VOUT corner was adjusted on the front.

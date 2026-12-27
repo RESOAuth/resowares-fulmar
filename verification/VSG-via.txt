@@ -1,0 +1,19 @@
+GND via near the G end of the VSG upper line
+Dimensions in mm, nominal KiCad Gerber and Excellon exports
+
+Rear view measured from the upper left
+Original centre before alignment (7.52, 18.65)
+Retained centre (6.97, 19.82)
+Right endpoint of upper line (6.76, 20.145)
+
+Via land diameter 0.60, plated drill 0.30, annular ring 0.15.
+Both sides tented. No mask opening over the via.
+Via land edge to pad copper outline     0.300
+Via land edge to G mask opening         0.260
+Via drill edge to G mask opening        0.410
+Via drill edge to nearest line ink      0.162
+
+The via and JP2.3 both connect to solid GND copper. The distances describe the drawn features within that plane. PCBWay lists minimum spacing of 0.10 mm and an annular ring of 0.15 mm for its standard service. Its black mask bridge figure for copper under 2 oz is 4.5 mil (0.1143 mm) in the advanced capability table. These are general benchmarks. PCBWay does not give a separate same-net tented-via setback in this table. PCBWay has not reviewed this board.
+
+https://www.pcbway.com/capabilities.html
+https://www.pcbway.com/helpcenter/ordering_parameter_instruction/Via_Process.html

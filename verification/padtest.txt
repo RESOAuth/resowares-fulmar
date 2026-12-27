@@ -1,0 +1,13 @@
+Mask window x min/max, y min/max, mm (11.56, 15.05, 18.37, 19.57)
+Mask window x min/max, y min/max, mm (11.56, 15.05, 16.87, 18.07)
+Mask window x min/max, y min/max, mm (11.56, 12.52, 15.37, 16.57)
+Mask window x min/max, y min/max, mm (13.45, 15.05, 15.37, 16.57)
+I overlapping same-net copper with a single continuous mask opening
+G overlapping same-net copper with a single continuous mask opening
+Nominal G mask edge to widest VIN tab at specified component origin, mm 0.215
+This is a geometry check only. The detector intentionally shares the JP3 area. There is no separate tab land. The tab can overlap O, and I is an open plated hole.
+
+Pad heights extracted from exported copper and mask layers
+U2.1 and JP3.3  |  y 15.97 mm  |  copper 1.20 mm  |  mask 1.20 mm  |  corner radius 0.264 mm
+U2.2 and JP3.2  |  y 17.47 mm  |  copper 1.20 mm  |  mask 1.20 mm  |  corner radius 0.264 mm
+U2.3 and JP3.1  |  y 18.97 mm  |  copper 1.20 mm  |  mask 1.20 mm  |  corner radius 0.264 mm

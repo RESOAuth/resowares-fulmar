@@ -1,0 +1,20 @@
+Topside SOT-89 revision, dimensions in mm
+Coordinates from upper left when looking at the front
+
+EN via (12.97, 15.33)   O centre (14.25, 15.97)
+B.Cu local VIN   O to (12.22, 15.97), then (11.65, 16.54) to V (11.65, 20.90).
+F.Cu C1 at (8.18, 16.13), rotation -90 degrees. Pad 1 VIN at (8.18, 14.73), pad 2 GND at (8.18, 17.53).
+F.Cu C2 at (2.48, 16.13), rotation +90 degrees. Pad 1 VOUT at (2.48, 17.53), pad 2 GND at (2.48, 14.73).
+U1 at (5.33, 15.53), L1 at (5.33, 18.73). All four parts moved 1.40 mm left.
+C1 returns through the front ground plane. The VSG GND via is at (9.03, 19.82) above JP2.3, near the upper VSG line endpoint. See VSG-via.txt.
+Single tented GND via under C2 at (2.48, 15.88).
+On F.Cu the 1.00 mm VIN trace starts at O (14.25, 15.97), runs to (14.25, 15.15), then (13.41, 14.31), (8.60, 14.31) and C1.1 (8.18, 14.73). The 0.75 mm VIN connection runs from inside C1.1 at (8.60, 14.90) in one 45° diagonal to (6.82, 16.68), then horizontally to U1.10.
+The 0.75 mm VOUT connection runs from inside C2.1 at (2.99, 17.53) to (3.84, 16.68) and U1.6. Each trace has a 0.22 mm straight centreline section at the IC. The rounded track ends overlap the pads.
+JP3 has a 0.75 mm rear O–I bridge centred at (14.25, 16.72) in the existing 0.88 mm mask window.
+The 1.00 mm VOUT trace runs from C2 to (2.48, 20.77), then to (4.19, 22.48) and J1.1.
+The EN via is centred beneath the first 5 of 5.5 V at (7.1131, 12.69). The front trace approaches diagonally from (6.33, 13.4731). The rear leg towards JP1 begins with a 45 degree turn to (7.8231, 11.98).
+The nets are unchanged. The original 1.50 mm hole pitch and all TC54 pad centres are unchanged. See padtest.txt for the matched copper and mask dimensions.
+The B.Cu EN leg runs at x 7.1131 from y 12.69 to 20.3231. It turns 45 degrees into the EN header pad.
+The R2 and R3 SMD pads share the same XY coordinates. The GND pads coincide at (7.485, 4.92), and CFG2 and CFG3 are on opposite layers at (5.835, 4.92). The front CFG3 trace runs straight to its via at (4.33, 7.07875). The rear CFG3 trace connects the via to R3.1 with a single bend.
+The CFG2 trace leaves R2.1 vertically to (5.835, 7.595), then runs diagonally to (4.83, 8.60) and vertically to U1.
+See Ground-review.txt for DC estimates and R2-R3-open.rpt for a check with both configuration links cut.

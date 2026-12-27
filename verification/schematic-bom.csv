@@ -1,0 +1,7 @@
+"Reference","Value","MPN","Footprint"
+"C1","22u 6.3V 20%","CGA5L1X7R0J226M160AC","Regulator:C_1206"
+"C2","22u 6.3V 20%","CGA5L1X7R0J226M160AC","Regulator:C_1206"
+"J1","1x04 RA","61300411021","Regulator:Angled_1x04"
+"L1","2.2uH","DFE252010F-2R2M=P2","Regulator:DFE252010"
+"R1","36.5k 1%","RC0603FR-0736K5L","Regulator:Axial_10.16_or_0603"
+"U1","TPS63900DSKR","TPS63900DSKR","Regulator:DSK0010A"

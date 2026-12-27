@@ -1,0 +1,46 @@
+Front view, dimensions in mm
+Measured from KiCad's F.Silkscreen, F.Cu and F.Mask Gerber exports. Silkscreen measurements include the 0.15 mm stroke.
+
+C2 left 226 ink extent        x 0.365 to 1.315
+C1 right 226 ink extent       x 9.345 to 10.295
+Both labels centred at        y 16.130
+Left 226 to C2 opening          0.319
+Right 226 to C1 opening         0.288
+EN copper and mask extent     x 11.560 to 12.520
+EN pad width                    0.960
+Right 226 to EN gap             1.265
+Margin above one EN pad width   0.305
+C1 pad mask to EN horizontally  2.440
+
+These are nominal design dimensions before fabrication tolerances.
+
+Minimum edge-to-edge distance from plotted white ink to the perimeter of
+each solder mask opening. The front body lines at C1, C2, U1 and L1
+have been removed. The data includes the pin-1 triangle and component values.
+
+Front, by nearest ink to each component's mask openings
+C1                       0.288 mm
+C2                       0.255 mm (the 2R2 value)
+L1                       0.278 mm
+U1 pin 1                 0.180 mm
+R2 ground hole           0.164 mm
+VOUT header corner       0.215 mm on each arm
+
+The tented EN via is at (7.1131, 12.6900) from the front upper-left corner.
+Its drill clears the first 5 by 0.198 mm and the decimal by 0.560 mm.
+The drill has no opening in the mask data.
+
+Rear, selected minima
+R2 ground hole           0.162 mm
+EN frame                 0.160 mm
+V/S/G frame              0.160 mm
+
+O/I/G on both sides      0.155 mm minimum to mask, 0.245 mm minimum to board edge
+R3 to frame              0.163 mm
+Last row to lower rule   0.160 mm
+
+Both faces meet the project target of 0.150 mm to mask openings.
+See Legend-clearances.txt for individual openings and via drills.
+
+PCBWay recommends 0.150 mm to prevent clipping of the legend.
+https://www.pcbway.com/helpcenter/Engineering_Questions/Spacing_between_silkscreen_and_openings.html

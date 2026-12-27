@@ -1,0 +1,13 @@
+{
+  "kicad": "10.0.9",
+  "plated_holes": 17,
+  "paste_apertures": {
+    "C1": 2,
+    "C2": 2,
+    "L1": 2,
+    "R1": 2,
+    "U1": 12
+  },
+  "origin_mm": "bottom left, Y up",
+  "pcb_sha256": "7fa3db6c08da8c1fdb006dad19bd7ab2b6a08846a0ba53b515e9401a640f3040"
+}

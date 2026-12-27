@@ -1,0 +1,29 @@
+Fulmar v0.1     Two ground vias
+Coordinates in mm, measured from the upper left on the front
+
+The via at (2.48, 15.88) is under the C2 body, centred below its GND land. The drill edge is 0.40 mm from the ground pad mask opening. Both sides are tented. The via is outside the copper land. On the rear, the hole projects inside the bin artwork with about 0.152 mm between the nominal drill and the nearest ink. The via near VSG stays at (9.03, 19.82).
+
+The separate C1 ground via was removed. C1 remains connected to the front ground plane. The rear EN trace now goes straight down from the via beneath the first 5 in 5.5 V before angling into the header. Four plated component holes also connect the ground planes at J1, JP3, R1 and R2.
+
+DC comparison with the earlier four-ground-via design, including the 1.00 mm VIN feed and 0.75 mm capacitor traces
+Return path from the U1 exposed pad to each GND pad
+
+                       15 µm       20 µm       25 µm  assumed barrel copper
+  C1.2 input           +24.6%      +27.1%      +29.0%
+  C2.2 output           +2.0%       +2.1%       +2.1%
+  J1.2 GND header      +17.4%      +17.6%      +17.6%
+
+Estimated C1 return resistance using 20 µm barrel copper and an assumed sheet resistance of 0.49 milliohms per square increases from 1.53 to 1.94 milliohms. With the two ground vias, moving the EN via and rerouting EN changed the C1 estimate from 1.932 to 1.943 milliohms. This is a comparison of the two layouts including the routing changes. It does not isolate the effect of any one change.
+
+The estimates use a DC resistive sheet model of the filled copper, tracks, ground pads and plated connections from each board. It uses a 0.032 mm grid, 35 µm copper on each side and a 1.6 mm board. The model treats the centres of contacts as equipotential regions and excludes the component, solder and pin resistances. These changes in DC return resistance cannot predict efficiency, voltage ripple, EMI or stability. Check the prototype under load.
+
+Drill and copper export checks
+R2.2  GND gtl (7.485, 4.920) 0.88 x 0.96 mm. Signal pad (5.835, 4.920) CFG2
+R3.2  GND gbl (7.485, 4.920) 0.88 x 0.96 mm. Signal pad (5.835, 4.920) CFG3
+R2.2 / R3.2 centre displacement 0.000 mm on both axes. Ground pad dimensions and corner radii match.
+gts (2.48, 15.88) 0.4 mm drill to nearest opening
+gts (9.03, 19.82) 1.545 mm drill to nearest opening
+gbs (2.48, 15.88) 6.137 mm drill to nearest opening
+gbs (9.03, 19.82) 0.41 mm drill to nearest opening
+Two ground vias, two EN vias, one SEL and one CFG3. The power feed from O to C1 is now 1.00 mm. No change to component holes.
+Segment count 69 to 61
